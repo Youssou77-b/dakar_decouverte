@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proposer un lieu - Dakar Découverte</title>
+  <link href="./output.css" rel="stylesheet">
+</head>
+<body class="bg-sky-50 text-slate-800">
+  <header class="bg-sky-900 text-white">
+    <nav class="max-w-5xl mx-auto p-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <a href="index.html" class="text-xl font-bold">Dakar Découverte</a>
+      <div class="flex gap-4">
+        <a href="lieux.html" class="hover:underline focus:underline">Les lieux</a>
+        <a href="proposer.html" class="underline">Proposer un lieu</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="max-w-2xl mx-auto p-4">
+    <h1 class="py-6 text-3xl font-bold text-sky-900">Proposer un lieu</h1>
+    <p class="mb-6">Vous connaissez un lieu à découvrir à Dakar ? Remplissez le formulaire. Les champs marqués d'une étoile sont obligatoires.</p>
+
+    <form action="#" method="post" class="bg-white rounded-xl border border-slate-200 p-6 flex flex-col gap-5">
+      <div class="flex flex-col gap-1">
+  <label for="nom" class="font-medium">Nom du lieu *</label>
+  <input type="text" id="nom" name="nom" required placeholder="Ex. : Île de Gorée"
+    class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:border-sky-600 focus:ring-4 focus:ring-sky-200 focus:outline-none">
+</div>
+
+<div class="flex flex-col gap-1">
+  <label for="categorie" class="font-medium">Catégorie *</label>
+  <select id="categorie" name="categorie" required
+    class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 focus:border-sky-600 focus:ring-4 focus:ring-sky-200 focus:outline-none">
+    <option value="">Choisir une catégorie</option>
+    <option>Culture</option>
+    <option>Loisirs</option>
+    <option>Nature</option>
+    <option>Restauration</option>
+  </select>
+</div>
+
+<div class="flex flex-col gap-1">
+  <label for="adresse" class="font-medium">Adresse ou zone *</label>
+  <input type="text" id="adresse" name="adresse" required placeholder="Ex. : Ngor, Dakar"
+    class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:border-sky-600 focus:ring-4 focus:ring-sky-200 focus:outline-none">
+</div>
+
+<div class="flex flex-col gap-1">
+  <label for="description" class="font-medium">Description *</label>
+  <textarea id="description" name="description" rows="4" required placeholder="Décrivez le lieu en quelques phrases"
+    class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:border-sky-600 focus:ring-4 focus:ring-sky-200 focus:outline-none"></textarea>
+</div>
+
+<div class="flex flex-col gap-1">
+  <label for="image" class="font-medium">Adresse de l'image <span class="font-normal text-slate-500">(facultatif)</span></label>
+  <input type="url" id="image" name="image" placeholder="https://..."
+    class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:border-sky-600 focus:ring-4 focus:ring-sky-200 focus:outline-none">
+</div>
+
+<div class="flex flex-col gap-1">
+  <label for="horaires" class="font-medium">Horaires ou indication *</label>
+  <input type="text" id="horaires" name="horaires" required placeholder="Ex. : Tous les jours de 9h à 18h"
+    class="w-full rounded-lg border border-slate-300 px-3 py-2 focus:border-sky-600 focus:ring-4 focus:ring-sky-200 focus:outline-none">
+</div>
+<div class="flex flex-col sm:flex-row gap-3 pt-2">
+  <button type="submit" class="rounded-lg bg-amber-500 px-5 py-3 font-medium hover:bg-amber-400 focus:ring-4 focus:ring-amber-200 focus:outline-none">Envoyer la proposition</button>
+  <a href="lieux.html" class="rounded-lg border-2 border-sky-900 px-5 py-3 text-center font-medium hover:bg-sky-100 focus:ring-4 focus:ring-sky-200 focus:outline-none">Annuler</a>
+</div>
+    </form>
+  </main>
+
+  <footer class="mt-8 p-4 text-center text-sm text-slate-600">Dakar Découverte, TP Tailwind à l'ESMT</footer>
+</body>
+</html>
